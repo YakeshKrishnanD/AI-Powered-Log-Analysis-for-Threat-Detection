@@ -131,16 +131,16 @@ flowchart LR
 ## 🖥️ Screenshots & Visual Interface
 
 ### 📊 1. Output 1
-![Output](Screenshots/output1.png)
+![Output](screenshots/output1.png)
 
 ### 📈 2. Output 2
-![Output](Screenshots/output2.png)
+![Output](screenshots/output2.png)
 
 ### 🚨 3. Output 3
-![Output](Screenshots/output3.png)
+![Output](screenshots/output3.png)
 
 ### 🖥️ 4. Output 4
-![Output](Screenshots/output4.png)
+![Output](screenshots/output4.png)
 
 ---
 
@@ -151,5 +151,3 @@ flowchart LR
 AI-Powered Log Analysis for Threat Detection — Real-time telemetry ingestion, anomaly detection, and SOC visualization workflows.
 
 ⭐ If you find this project useful, consider giving the repository a star.
-
-```
